@@ -1,0 +1,53 @@
+{
+  "development_samples": 640,
+  "test_samples": 161,
+  "test_errors": 3,
+  "accuracy": 0.9813664596273292,
+  "macro_f1": 0.9749380165289256,
+  "per_class": {
+    "BRCA": {
+      "precision": 0.9836065573770492,
+      "recall": 1.0,
+      "f1": 0.9917355371900827,
+      "support": 60
+    },
+    "COAD": {
+      "precision": 0.9375,
+      "recall": 0.9375,
+      "f1": 0.9375,
+      "support": 16
+    },
+    "KIRC": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 30
+    },
+    "LUAD": {
+      "precision": 0.9629629629629629,
+      "recall": 0.9285714285714286,
+      "f1": 0.9454545454545454,
+      "support": 28
+    },
+    "PRAD": {
+      "precision": 1.0,
+      "recall": 1.0,
+      "f1": 1.0,
+      "support": 27
+    }
+  },
+  "features_retained": 20254,
+  "fit_seconds": 0.7115941219999513,
+  "converged": true,
+  "baseline_run": {
+    "path": "outputs/baseline/run.json",
+    "sha256": "153fd2a15f45952e7d71272ff984ede3e92151a99c360a11ea882532c2f20b04"
+  },
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0"
+  }
+}

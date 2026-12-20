@@ -1,0 +1,24 @@
+# Local Python environments and generated metadata
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+/build/
+/dist/
+
+# Downloaded datasets and generated run directories
+/data/raw/
+/data/data.csv
+/data/labels.csv
+TCGA-PANCAN-HiSeq-801x20531.tar.gz
+gene+expression+cancer+rna+seq.zip
+/outputs/
+
+# Local environment settings and OS files
+.env
+.env.*
+.DS_Store
+Thumbs.db

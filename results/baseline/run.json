@@ -1,0 +1,62 @@
+{
+  "model": "l2_logistic_regression",
+  "pipeline": {
+    "variance": {
+      "threshold": 0.0
+    },
+    "scale": {
+      "copy": true,
+      "with_mean": true,
+      "with_std": true
+    },
+    "classifier": {
+      "C": 1.0,
+      "class_weight": null,
+      "dual": false,
+      "fit_intercept": true,
+      "intercept_scaling": 1,
+      "l1_ratio": 0.0,
+      "max_iter": 1000,
+      "n_jobs": null,
+      "penalty": "deprecated",
+      "random_state": null,
+      "solver": "lbfgs",
+      "tol": 0.0001,
+      "verbose": 0,
+      "warm_start": false
+    }
+  },
+  "data": {
+    "features": {
+      "path": ".baseline-verification/data/raw/data.csv",
+      "sha256": "e3e7eff51f4a5fe5f121fb183c09786c767c755ef10d1c7b3ce3c193a7082ca9"
+    },
+    "labels": {
+      "path": ".baseline-verification/data/raw/labels.csv",
+      "sha256": "e1653ccf5a630deb3b953ccac5a8b331b89adc5433e5d2d3444c1fc01d79e7aa"
+    },
+    "holdout": {
+      "path": ".baseline-verification/holdout.csv",
+      "sha256": "de8d39eeb2671d80b544dc813e1eb5b7a0fb9deb030264681c6c79faee94bbbe"
+    },
+    "development_samples": 640,
+    "holdout_samples": 161
+  },
+  "cross_validation": {
+    "n_splits": 5,
+    "shuffle": true,
+    "random_state": 42,
+    "folds_run": 5,
+    "metric": "macro_f1",
+    "macro_f1_mean": 0.9953879308199577,
+    "macro_f1_std": 0.007296971987566045,
+    "all_folds_converged": true
+  },
+  "versions": {
+    "python": "3.12.16",
+    "numpy": "2.3.5",
+    "pandas": "2.2.3",
+    "scipy": "1.17.0",
+    "scikit-learn": "1.8.0"
+  }
+}

@@ -1,0 +1,3 @@
+# Keep the checksummed split and reference run files stable across operating systems.
+*.csv text eol=lf
+*.json text eol=lf
